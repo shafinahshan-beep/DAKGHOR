@@ -1,0 +1,9 @@
+{
+  "id": "996dd887-8293-4ce9-a4ea-731ba743b812",
+  "from": "alice@example.com",
+  "recipients": [
+    "bob@example.com"
+  ],
+  "size": 104,
+  "receivedAt": "2026-12-07T15:01:13.314Z"
+}
