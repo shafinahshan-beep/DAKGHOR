@@ -1,0 +1,23 @@
+# Libraries installed by npm
+node_modules/
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Local data (saved emails)
+data/
+
+# Keys and certificates
+*.pem
+*.key
+*.crt
+
+# Logs
+*.log
+
+# Tool and OS files
+.claude/
+.DS_Store
+Thumbs.db
